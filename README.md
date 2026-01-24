@@ -91,6 +91,4 @@ The company system provides all the characteristics needed by a business to carr
     <img src="./photos/9.png">
 </p>
 
-<p align="center">
-    <img src="./photos/10.png">
-</p>
+
